@@ -1,0 +1,454 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12BF4B1C045310FE10CC036E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2347BC81A2EA699EB5B40861 /* PrivacyInfo.xcprivacy */; };
+		241D8E492FA6E1FB00F7D5EE /* Sounds in Resources */ = {isa = PBXBuildFile; fileRef = 241D8E482FA6E1FB00F7D5EE /* Sounds */; };
+		27CE31BF1113CC2F5184B8DB /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA4C803DA71C8F185F37ACC /* HapticManager.swift */; };
+		62F82F40D549523A6C7E42EC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C7BBF9FFCB8B6D217CA742A /* ContentView.swift */; };
+		79B26C00B3042F8B5BAFEBC8 /* AnimalData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49992BAFC40F6BA6825BED6E /* AnimalData.swift */; };
+		8A94D0140701F303AAD025CB /* AnimalCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C557BDD68F64F3CDD3E1E2CD /* AnimalCardView.swift */; };
+		3D1FEA146010420E9DD75E43 /* ColorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2866AD010D1E4ADEB91CC929 /* ColorsView.swift */; };
+		9BA5F432151717B0277EFC9E /* TapAnimalsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F09A9EAC2C42879806E0E9D /* TapAnimalsApp.swift */; };
+		AA11BB22CC33DD44EE55FF66 /* AnimalColorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99AABB00CC11DD22EE33FF44 /* AnimalColorTests.swift */; };
+		BE9C4755A2393EED3B51D507 /* AnimalDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 161290103E945AED3896BE67 /* AnimalDataTests.swift */; };
+		C80527AA5E3E6261948A8143 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 066CF5CF6A4D35388092238A /* SoundManager.swift */; };
+		F1153A708978391C0D788982 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51DCBEA74BEAA7844963C646 /* Assets.xcassets */; };
+		BB22CC44DD55EE66FF77AA89 /* StoreKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */; };
+		DD44EE66FF77AA88BB99CC01 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC33DD55EE66FF77AA88BB9A /* PaywallView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		71964A19A7A7CFAB23512D85 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5EEAE7714764823378079FD8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 889049F2875BC6BBA41EDD03;
+			remoteInfo = TapAnimals;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		066CF5CF6A4D35388092238A /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		0C7BBF9FFCB8B6D217CA742A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		99AABB00CC11DD22EE33FF44 /* AnimalColorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalColorTests.swift; sourceTree = "<group>"; };
+		161290103E945AED3896BE67 /* AnimalDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalDataTests.swift; sourceTree = "<group>"; };
+		1863AF02974EF8A2B2549C64 /* .gitkeep */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
+		2347BC81A2EA699EB5B40861 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		241D8E482FA6E1FB00F7D5EE /* Sounds */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Sounds; path = TapAnimals/Sounds; sourceTree = "<group>"; };
+		49992BAFC40F6BA6825BED6E /* AnimalData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalData.swift; sourceTree = "<group>"; };
+		4F09A9EAC2C42879806E0E9D /* TapAnimalsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapAnimalsApp.swift; sourceTree = "<group>"; };
+		51DCBEA74BEAA7844963C646 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C557BDD68F64F3CDD3E1E2CD /* AnimalCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalCardView.swift; sourceTree = "<group>"; };
+		CBA4C803DA71C8F185F37ACC /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		2866AD010D1E4ADEB91CC929 /* ColorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorsView.swift; sourceTree = "<group>"; };
+		D3B26D6983A7274A343EEC78 /* TapAnimals.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapAnimals.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC4188434540669AAE3D34CC /* TapAnimalsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TapAnimalsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE4E09CB844920740C0A7823 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitManager.swift; sourceTree = "<group>"; };
+		CC33DD55EE66FF77AA88BB9A /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		718B137B3CC4CB3FF44699A0 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				1863AF02974EF8A2B2549C64 /* .gitkeep */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		91FA2299662634EACABB637B /* TapAnimalsTests */ = {
+			isa = PBXGroup;
+			children = (
+				99AABB00CC11DD22EE33FF44 /* AnimalColorTests.swift */,
+				161290103E945AED3896BE67 /* AnimalDataTests.swift */,
+			);
+			path = TapAnimalsTests;
+			sourceTree = "<group>";
+		};
+		970CB9EFE48F2E86CB3CC179 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D3B26D6983A7274A343EEC78 /* TapAnimals.app */,
+				DC4188434540669AAE3D34CC /* TapAnimalsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B79945F3159891397C7A9AC8 /* TapAnimals */ = {
+			isa = PBXGroup;
+			children = (
+				C557BDD68F64F3CDD3E1E2CD /* AnimalCardView.swift */,
+				49992BAFC40F6BA6825BED6E /* AnimalData.swift */,
+				51DCBEA74BEAA7844963C646 /* Assets.xcassets */,
+				0C7BBF9FFCB8B6D217CA742A /* ContentView.swift */,
+				CBA4C803DA71C8F185F37ACC /* HapticManager.swift */,
+				2866AD010D1E4ADEB91CC929 /* ColorsView.swift */,
+				DE4E09CB844920740C0A7823 /* Info.plist */,
+				2347BC81A2EA699EB5B40861 /* PrivacyInfo.xcprivacy */,
+				066CF5CF6A4D35388092238A /* SoundManager.swift */,
+				AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */,
+				CC33DD55EE66FF77AA88BB9A /* PaywallView.swift */,
+				4F09A9EAC2C42879806E0E9D /* TapAnimalsApp.swift */,
+				718B137B3CC4CB3FF44699A0 /* Sounds */,
+			);
+			path = TapAnimals;
+			sourceTree = "<group>";
+		};
+		C1C772EFC3C36E033BAB6C31 = {
+			isa = PBXGroup;
+			children = (
+				241D8E482FA6E1FB00F7D5EE /* Sounds */,
+				B79945F3159891397C7A9AC8 /* TapAnimals */,
+				91FA2299662634EACABB637B /* TapAnimalsTests */,
+				970CB9EFE48F2E86CB3CC179 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		889049F2875BC6BBA41EDD03 /* TapAnimals */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5054D6705B3FFA0B93C27A5B /* Build configuration list for PBXNativeTarget "TapAnimals" */;
+			buildPhases = (
+				8445DD309DC6856027389FA0 /* Sources */,
+				F7A994A056F6A326823239FC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TapAnimals;
+			packageProductDependencies = (
+			);
+			productName = TapAnimals;
+			productReference = D3B26D6983A7274A343EEC78 /* TapAnimals.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DF554C4C64C00DD825364B23 /* TapAnimalsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03485BDFCC69327449FCD0F5 /* Build configuration list for PBXNativeTarget "TapAnimalsTests" */;
+			buildPhases = (
+				9C7EF57E016D47CFCCAE38C3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				48C724C9F696D2D32835B7BF /* PBXTargetDependency */,
+			);
+			name = TapAnimalsTests;
+			packageProductDependencies = (
+			);
+			productName = TapAnimalsTests;
+			productReference = DC4188434540669AAE3D34CC /* TapAnimalsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5EEAE7714764823378079FD8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = F8EE84900B9B039CAFA9BC80 /* Build configuration list for PBXProject "TapAnimals" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C1C772EFC3C36E033BAB6C31;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 970CB9EFE48F2E86CB3CC179 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				889049F2875BC6BBA41EDD03 /* TapAnimals */,
+				DF554C4C64C00DD825364B23 /* TapAnimalsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F7A994A056F6A326823239FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				241D8E492FA6E1FB00F7D5EE /* Sounds in Resources */,
+				F1153A708978391C0D788982 /* Assets.xcassets in Resources */,
+				12BF4B1C045310FE10CC036E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8445DD309DC6856027389FA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A94D0140701F303AAD025CB /* AnimalCardView.swift in Sources */,
+				79B26C00B3042F8B5BAFEBC8 /* AnimalData.swift in Sources */,
+				62F82F40D549523A6C7E42EC /* ContentView.swift in Sources */,
+				27CE31BF1113CC2F5184B8DB /* HapticManager.swift in Sources */,
+				3D1FEA146010420E9DD75E43 /* ColorsView.swift in Sources */,
+				C80527AA5E3E6261948A8143 /* SoundManager.swift in Sources */,
+				BB22CC44DD55EE66FF77AA89 /* StoreKitManager.swift in Sources */,
+				DD44EE66FF77AA88BB99CC01 /* PaywallView.swift in Sources */,
+				9BA5F432151717B0277EFC9E /* TapAnimalsApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C7EF57E016D47CFCCAE38C3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA11BB22CC33DD44EE55FF66 /* AnimalColorTests.swift in Sources */,
+				BE9C4755A2393EED3B51D507 /* AnimalDataTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		48C724C9F696D2D32835B7BF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 889049F2875BC6BBA41EDD03 /* TapAnimals */;
+			targetProxy = 71964A19A7A7CFAB23512D85 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1F5E6EB5DD092BE253CA1B66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = L45Z5RM37C;
+				INFOPLIST_FILE = TapAnimals/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mkampli.tapanimals.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8AF0BE0A6A89E98B2F07D3CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A227A4A754F3327DB2B969C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		A2986935014DAAF8BFB24416 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tapanimals.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapAnimals.app/TapAnimals";
+			};
+			name = Release;
+		};
+		BC7D343D655D230539B3E99A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tapanimals.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapAnimals.app/TapAnimals";
+			};
+			name = Debug;
+		};
+		EBDBE17ED1F84152854D599C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = L45Z5RM37C;
+				INFOPLIST_FILE = TapAnimals/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mkampli.tapanimals.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03485BDFCC69327449FCD0F5 /* Build configuration list for PBXNativeTarget "TapAnimalsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC7D343D655D230539B3E99A /* Debug */,
+				A2986935014DAAF8BFB24416 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5054D6705B3FFA0B93C27A5B /* Build configuration list for PBXNativeTarget "TapAnimals" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F5E6EB5DD092BE253CA1B66 /* Debug */,
+				EBDBE17ED1F84152854D599C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F8EE84900B9B039CAFA9BC80 /* Build configuration list for PBXProject "TapAnimals" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A227A4A754F3327DB2B969C0 /* Debug */,
+				8AF0BE0A6A89E98B2F07D3CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5EEAE7714764823378079FD8 /* Project object */;
+}

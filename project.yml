@@ -1,0 +1,75 @@
+name: TapAnimals
+options:
+  bundleIdPrefix: com.tapanimals
+  deploymentTarget:
+    iOS: "16.0"
+  defaultConfig: Debug
+
+settings:
+  SWIFT_VERSION: 5.9
+
+targets:
+  TapAnimals:
+    type: application
+    platform: iOS
+    sources:
+      - path: TapAnimals
+    resources:
+      - path: TapAnimals/Sounds
+      - path: TapAnimals/PrivacyInfo.xcprivacy
+    info:
+      path: TapAnimals/Info.plist
+      properties:
+        CFBundleName: Tap Animals
+        CFBundleDisplayName: Tap Animals
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        LSRequiresIPhoneOS: true
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.tapanimals.app
+      INFOPLIST_FILE: TapAnimals/Info.plist
+      DEVELOPMENT_TEAM: ""          # ← paste your 10-char Apple Team ID here
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  TapAnimalsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: TapAnimalsTests
+    dependencies:
+      - target: TapAnimals
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.tapanimals.tests
+      GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  TapAnimals:
+    build:
+      targets:
+        TapAnimals: all
+        TapAnimalsTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - name: TapAnimalsTests
+          parallelizable: true
+          randomExecutionOrder: true
+    profile:
+      config: Release
+    archive:
+      config: Release
+
+configs:
+  Debug: debug
+  Release: release
