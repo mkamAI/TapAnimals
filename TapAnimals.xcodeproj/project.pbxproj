@@ -10,17 +10,21 @@
 		12BF4B1C045310FE10CC036E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 2347BC81A2EA699EB5B40861 /* PrivacyInfo.xcprivacy */; };
 		241D8E492FA6E1FB00F7D5EE /* Sounds in Resources */ = {isa = PBXBuildFile; fileRef = 241D8E482FA6E1FB00F7D5EE /* Sounds */; };
 		27CE31BF1113CC2F5184B8DB /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA4C803DA71C8F185F37ACC /* HapticManager.swift */; };
+		3D1FEA146010420E9DD75E43 /* ColorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2866AD010D1E4ADEB91CC929 /* ColorsView.swift */; };
 		62F82F40D549523A6C7E42EC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C7BBF9FFCB8B6D217CA742A /* ContentView.swift */; };
 		79B26C00B3042F8B5BAFEBC8 /* AnimalData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49992BAFC40F6BA6825BED6E /* AnimalData.swift */; };
 		8A94D0140701F303AAD025CB /* AnimalCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C557BDD68F64F3CDD3E1E2CD /* AnimalCardView.swift */; };
-		3D1FEA146010420E9DD75E43 /* ColorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2866AD010D1E4ADEB91CC929 /* ColorsView.swift */; };
 		9BA5F432151717B0277EFC9E /* TapAnimalsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F09A9EAC2C42879806E0E9D /* TapAnimalsApp.swift */; };
 		AA11BB22CC33DD44EE55FF66 /* AnimalColorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99AABB00CC11DD22EE33FF44 /* AnimalColorTests.swift */; };
+		BB22CC44DD55EE66FF77AA89 /* StoreKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */; };
 		BE9C4755A2393EED3B51D507 /* AnimalDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 161290103E945AED3896BE67 /* AnimalDataTests.swift */; };
 		C80527AA5E3E6261948A8143 /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 066CF5CF6A4D35388092238A /* SoundManager.swift */; };
-		F1153A708978391C0D788982 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51DCBEA74BEAA7844963C646 /* Assets.xcassets */; };
-		BB22CC44DD55EE66FF77AA89 /* StoreKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */; };
 		DD44EE66FF77AA88BB99CC01 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC33DD55EE66FF77AA88BB9A /* PaywallView.swift */; };
+		AA22BB44CC55DD66EE77FF02 /* NumbersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA22BB44CC55DD66EE77FF01 /* NumbersView.swift */; };
+		AA22BB44CC55DD66EE77FF04 /* ShapesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA22BB44CC55DD66EE77FF03 /* ShapesView.swift */; };
+		AA22BB44CC55DD66EE77FF06 /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA22BB44CC55DD66EE77FF05 /* QuizView.swift */; };
+		AA22BB44CC55DD66EE77FF08 /* RhymesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA22BB44CC55DD66EE77FF07 /* RhymesView.swift */; };
+		F1153A708978391C0D788982 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 51DCBEA74BEAA7844963C646 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -36,22 +40,26 @@
 /* Begin PBXFileReference section */
 		066CF5CF6A4D35388092238A /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
 		0C7BBF9FFCB8B6D217CA742A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		99AABB00CC11DD22EE33FF44 /* AnimalColorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalColorTests.swift; sourceTree = "<group>"; };
 		161290103E945AED3896BE67 /* AnimalDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalDataTests.swift; sourceTree = "<group>"; };
 		1863AF02974EF8A2B2549C64 /* .gitkeep */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitkeep; sourceTree = "<group>"; };
 		2347BC81A2EA699EB5B40861 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		241D8E482FA6E1FB00F7D5EE /* Sounds */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Sounds; path = TapAnimals/Sounds; sourceTree = "<group>"; };
+		2866AD010D1E4ADEB91CC929 /* ColorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorsView.swift; sourceTree = "<group>"; };
 		49992BAFC40F6BA6825BED6E /* AnimalData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalData.swift; sourceTree = "<group>"; };
 		4F09A9EAC2C42879806E0E9D /* TapAnimalsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapAnimalsApp.swift; sourceTree = "<group>"; };
 		51DCBEA74BEAA7844963C646 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		99AABB00CC11DD22EE33FF44 /* AnimalColorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalColorTests.swift; sourceTree = "<group>"; };
+		AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitManager.swift; sourceTree = "<group>"; };
 		C557BDD68F64F3CDD3E1E2CD /* AnimalCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalCardView.swift; sourceTree = "<group>"; };
 		CBA4C803DA71C8F185F37ACC /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
-		2866AD010D1E4ADEB91CC929 /* ColorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorsView.swift; sourceTree = "<group>"; };
-		D3B26D6983A7274A343EEC78 /* TapAnimals.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapAnimals.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		DC4188434540669AAE3D34CC /* TapAnimalsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TapAnimalsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		DE4E09CB844920740C0A7823 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitManager.swift; sourceTree = "<group>"; };
 		CC33DD55EE66FF77AA88BB9A /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		AA22BB44CC55DD66EE77FF01 /* NumbersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumbersView.swift; sourceTree = "<group>"; };
+		AA22BB44CC55DD66EE77FF03 /* ShapesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShapesView.swift; sourceTree = "<group>"; };
+		AA22BB44CC55DD66EE77FF05 /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizView.swift; sourceTree = "<group>"; };
+		AA22BB44CC55DD66EE77FF07 /* RhymesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RhymesView.swift; sourceTree = "<group>"; };
+		D3B26D6983A7274A343EEC78 /* TapAnimals.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapAnimals.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC4188434540669AAE3D34CC /* TapAnimalsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TapAnimalsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE4E09CB844920740C0A7823 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -95,6 +103,10 @@
 				066CF5CF6A4D35388092238A /* SoundManager.swift */,
 				AA11BB33CC44DD55EE66FF78 /* StoreKitManager.swift */,
 				CC33DD55EE66FF77AA88BB9A /* PaywallView.swift */,
+				AA22BB44CC55DD66EE77FF01 /* NumbersView.swift */,
+				AA22BB44CC55DD66EE77FF03 /* ShapesView.swift */,
+				AA22BB44CC55DD66EE77FF05 /* QuizView.swift */,
+				AA22BB44CC55DD66EE77FF07 /* RhymesView.swift */,
 				4F09A9EAC2C42879806E0E9D /* TapAnimalsApp.swift */,
 				718B137B3CC4CB3FF44699A0 /* Sounds */,
 			);
@@ -205,6 +217,10 @@
 				C80527AA5E3E6261948A8143 /* SoundManager.swift in Sources */,
 				BB22CC44DD55EE66FF77AA89 /* StoreKitManager.swift in Sources */,
 				DD44EE66FF77AA88BB99CC01 /* PaywallView.swift in Sources */,
+				AA22BB44CC55DD66EE77FF02 /* NumbersView.swift in Sources */,
+				AA22BB44CC55DD66EE77FF04 /* ShapesView.swift in Sources */,
+				AA22BB44CC55DD66EE77FF06 /* QuizView.swift in Sources */,
+				AA22BB44CC55DD66EE77FF08 /* RhymesView.swift in Sources */,
 				9BA5F432151717B0277EFC9E /* TapAnimalsApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -370,6 +386,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = L45Z5RM37C;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -387,6 +404,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = L45Z5RM37C;
 				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

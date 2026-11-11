@@ -16,6 +16,8 @@ struct AnimalCardView: View {
     @State private var bounceTask: Task<Void, Never>?
     @State private var labelTask: Task<Void, Never>?
     @State private var speakTask: Task<Void, Never>?
+    @State private var factTask: Task<Void, Never>?
+    @State private var showFact: Bool = false
 
     var body: some View {
         ZStack {
@@ -74,6 +76,25 @@ struct AnimalCardView: View {
                     .scaleEffect(showSoundLabel ? 1.0 : 0.5)
                     .animation(.spring(response: 0.3, dampingFraction: 0.5), value: showSoundLabel)
 
+                // Fun fact bubble (premium — only shows when not locked)
+                if !isLocked {
+                    Text("💡 \(animal.fact)")
+                        .font(.system(size: 16, weight: .semibold, design: .rounded))
+                        .foregroundColor(.white)
+                        .multilineTextAlignment(.center)
+                        .padding(.horizontal, 20)
+                        .padding(.vertical, 10)
+                        .background(
+                            RoundedRectangle(cornerRadius: 16)
+                                .fill(Color.black.opacity(0.25))
+                        )
+                        .padding(.horizontal, 24)
+                        .padding(.top, 12)
+                        .opacity(showFact ? 1.0 : 0.0)
+                        .scaleEffect(showFact ? 1.0 : 0.85)
+                        .animation(.spring(response: 0.4, dampingFraction: 0.6), value: showFact)
+                }
+
                 Spacer()
 
                 // Swipe hint
@@ -113,6 +134,8 @@ struct AnimalCardView: View {
             bounceTask?.cancel()
             labelTask?.cancel()
             speakTask?.cancel()
+            factTask?.cancel()
+            showFact = false
             SoundManager.shared.stopAll()
         }
         .simultaneousGesture(TapGesture().onEnded { handleTap() })
@@ -165,6 +188,21 @@ struct AnimalCardView: View {
             try? await Task.sleep(for: .milliseconds(1800))
             guard !Task.isCancelled else { return }
             SoundManager.shared.speak("This is a \(animal.name)!")
+        }
+
+        // 7. Fun fact appears and is spoken after ~3.5 seconds (premium: only when unlocked)
+        if !isLocked {
+            factTask?.cancel()
+            showFact = false
+            factTask = Task { @MainActor in
+                try? await Task.sleep(for: .milliseconds(3500))
+                guard !Task.isCancelled else { return }
+                showFact = true
+                SoundManager.shared.speak(animal.fact)
+                try? await Task.sleep(for: .milliseconds(6000))
+                guard !Task.isCancelled else { return }
+                withAnimation { showFact = false }
+            }
         }
     }
 }

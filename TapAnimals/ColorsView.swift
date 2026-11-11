@@ -21,8 +21,12 @@ private let learningColors: [ColorItem] = [
     ColorItem(name: "Black",  color: Color(red: 0.15, green: 0.15, blue: 0.18), textColor: .white, emoji: "🐼"),
 ]
 
+private let freeColorCount = 4
+
 struct ColorCardView: View {
     let item: ColorItem
+    var isLocked: Bool = false
+    var onLockedTap: (() -> Void)? = nil
     @State private var scale: CGFloat = 1.0
     @State private var showName: Bool = false
 
@@ -41,10 +45,31 @@ struct ColorCardView: View {
                     .scaleEffect(showName ? 1.15 : 1.0)
                     .animation(.spring(response: 0.25, dampingFraction: 0.5), value: showName)
             }
+
+            // Lock overlay
+            if isLocked {
+                RoundedRectangle(cornerRadius: 24)
+                    .fill(Color.black.opacity(0.45))
+                VStack(spacing: 6) {
+                    Image(systemName: "lock.fill")
+                        .font(.system(size: 28))
+                        .foregroundColor(.white)
+                    Text(item.name)
+                        .font(.system(size: 16, weight: .black, design: .rounded))
+                        .foregroundColor(.white.opacity(0.80))
+                }
+            }
         }
         .scaleEffect(scale)
         .animation(.spring(response: 0.3, dampingFraction: 0.4), value: scale)
-        .onTapGesture { handleTap() }
+        .onTapGesture {
+            if isLocked {
+                HapticManager.shared.impact(.medium)
+                onLockedTap?()
+            } else {
+                handleTap()
+            }
+        }
     }
 
     private func handleTap() {
@@ -65,6 +90,8 @@ struct ColorCardView: View {
 }
 
 struct ColorsView: View {
+    @ObservedObject var store: StoreKitManager
+    @Binding var showPaywall: Bool
     let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
 
     var body: some View {
@@ -92,9 +119,13 @@ struct ColorsView: View {
 
                 ScrollView(showsIndicators: false) {
                     LazyVGrid(columns: columns, spacing: 14) {
-                        ForEach(learningColors) { item in
-                            ColorCardView(item: item)
-                                .aspectRatio(1.0, contentMode: .fit)
+                        ForEach(Array(learningColors.enumerated()), id: \.offset) { index, item in
+                            ColorCardView(
+                                item: item,
+                                isLocked: !store.isUnlocked && index >= freeColorCount,
+                                onLockedTap: { showPaywall = true }
+                            )
+                            .aspectRatio(1.0, contentMode: .fit)
                         }
                     }
                     .padding(.horizontal, 18)
@@ -106,5 +137,5 @@ struct ColorsView: View {
 }
 
 #Preview {
-    ColorsView()
+    ColorsView(store: StoreKitManager.shared, showPaywall: .constant(false))
 }

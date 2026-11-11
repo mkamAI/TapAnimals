@@ -27,13 +27,13 @@ struct PaywallView: View {
                     .padding(.bottom, 20)
 
                 // Headline
-                Text("Unlock All Animals!")
+                Text("Full Learning Pack")
                     .font(.system(size: 30, weight: .black, design: .rounded))
                     .foregroundColor(.white)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 24)
 
-                Text("You've explored the first 4 animals.\nUnlock all 20 for endless discovery!")
+                Text("Unlock everything your toddler needs\nto learn animals, numbers & shapes!")
                     .font(.system(size: 17, weight: .medium, design: .rounded))
                     .foregroundColor(.white.opacity(0.9))
                     .multilineTextAlignment(.center)
@@ -42,10 +42,13 @@ struct PaywallView: View {
 
                 // Feature list
                 VStack(alignment: .leading, spacing: 14) {
-                    featureRow("🔊", "Authentic sounds for all 20 animals")
-                    featureRow("📵", "100% offline — works on planes & trips")
-                    featureRow("🚫", "No ads, no subscriptions, ever")
-                    featureRow("♾️", "One-time unlock, yours forever")
+                    featureRow("🐾", "All 20 animals with authentic sounds")
+                    featureRow("🎨", "All 10 colors — unlock 6 more!")
+                    featureRow("💡", "Fun animal facts after every sound")
+                    featureRow("🔢", "Numbers 1–10 with counting animals")
+                    featureRow("🔷", "8 shapes — circles, stars & more")
+                    featureRow("🎮", "Guess the Animal quiz game")
+                    featureRow("♾️", "One-time purchase, no subscription")
                 }
                 .padding(.horizontal, 40)
                 .padding(.top, 28)
@@ -119,7 +122,7 @@ struct PaywallView: View {
         if let product = store.product {
             return "Unlock for \(product.displayPrice)"
         }
-        return "Unlock All Animals"
+        return "Unlock Full Learning Pack"
     }
 
     private func featureRow(_ emoji: String, _ text: String) -> some View {
