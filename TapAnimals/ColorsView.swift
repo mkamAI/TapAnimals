@@ -92,7 +92,7 @@ struct ColorCardView: View {
 struct ColorsView: View {
     @ObservedObject var store: StoreKitManager
     @Binding var showPaywall: Bool
-    let columns = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
+    let columns = [GridItem(.adaptive(minimum: 150), spacing: 14)]
 
     var body: some View {
         ZStack {

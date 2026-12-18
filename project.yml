@@ -22,21 +22,22 @@ targets:
       properties:
         CFBundleName: Tap Animals
         CFBundleDisplayName: Tap Animals
-        CFBundleShortVersionString: "1.0"
-        CFBundleVersion: "1"
+        CFBundleShortVersionString: "1.4"
+        CFBundleVersion: "7"
         LSRequiresIPhoneOS: true
-        UIRequiresFullScreen: true
         UIStatusBarHidden: true
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
         UISupportedInterfaceOrientations~ipad:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationPortraitUpsideDown
     settings:
-      PRODUCT_BUNDLE_IDENTIFIER: com.tapanimals.app
+      PRODUCT_BUNDLE_IDENTIFIER: com.mkampli.tapanimals.app
       INFOPLIST_FILE: TapAnimals/Info.plist
-      DEVELOPMENT_TEAM: ""          # ← paste your 10-char Apple Team ID here
+      DEVELOPMENT_TEAM: L45Z5RM37C
       ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
       ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
 

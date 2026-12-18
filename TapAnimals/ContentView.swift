@@ -48,6 +48,7 @@ struct ContentView: View {
 
         }
         .tint(Color(red: 1.0, green: 0.50, blue: 0.10))
+        .adaptiveTabStyle()
         .sheet(isPresented: $showPaywall) {
             PaywallView(store: store, isPresented: $showPaywall)
         }
@@ -76,11 +77,14 @@ struct AnimalsTabView: View {
                         onLockedTap: { showPaywall = true }
                     )
                     .tag(offset)
-                    .ignoresSafeArea()
                 }
             }
             .tabViewStyle(.page(indexDisplayMode: .never))
             .ignoresSafeArea(edges: .top)
+            .background(
+                Animal.all[min(max(lastAnimalIndex, 0), Animal.all.count - 1)].bottomColor
+                    .ignoresSafeArea()
+            )
             .onChange(of: lastAnimalIndex) { newIndex in
                 if !isUnlocked && newIndex >= freeAnimalCount {
                     lastAnimalIndex = freeAnimalCount - 1
@@ -148,4 +152,18 @@ struct QuizFullScreenView: View {
 
 #Preview {
     ContentView()
+}
+
+// MARK: - Adaptive layout helpers (iPhone Duo / large displays)
+
+extension View {
+    /// Tab bar on compact width (folded iPhone Duo, iPhone); sidebar-capable on regular width (unfolded iPhone Duo, iPad).
+    @ViewBuilder
+    func adaptiveTabStyle() -> some View {
+        if #available(iOS 18.0, *) {
+            self.tabViewStyle(.sidebarAdaptable)
+        } else {
+            self
+        }
+    }
 }

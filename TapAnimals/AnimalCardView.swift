@@ -19,6 +19,10 @@ struct AnimalCardView: View {
     @State private var factTask: Task<Void, Never>?
     @State private var showFact: Bool = false
 
+    // Short landscape windows (folded iPhone Duo / iPhone on its side) get a tighter layout
+    @Environment(\.verticalSizeClass) private var verticalSizeClass
+    private var isCompactHeight: Bool { verticalSizeClass == .compact }
+
     var body: some View {
         ZStack {
             LinearGradient(
@@ -36,9 +40,9 @@ struct AnimalCardView: View {
                     .font(.system(size: 18, weight: .semibold, design: .rounded))
                     .foregroundColor(.white.opacity(0.85))
                     .padding(.horizontal, 18)
-                    .padding(.vertical, 8)
+                    .padding(.vertical, isCompactHeight ? 5 : 8)
                     .background(Capsule().fill(Color.white.opacity(0.25)))
-                    .padding(.bottom, 12)
+                    .padding(.bottom, isCompactHeight ? 6 : 12)
 
                 // "Tap to learn!" nudge — visible only before first tap
                 Text("Tap to learn!")
@@ -49,29 +53,29 @@ struct AnimalCardView: View {
                     .background(Capsule().fill(Color.white.opacity(0.20)))
                     .opacity(hasBeenTapped ? 0 : 1)
                     .animation(.easeOut(duration: 0.4), value: hasBeenTapped)
-                    .padding(.bottom, 10)
+                    .padding(.bottom, isCompactHeight ? 4 : 10)
 
                 // Animal emoji
                 Text(animal.emoji)
-                    .font(.system(size: 150))
+                    .font(.system(size: isCompactHeight ? 96 : 150))
                     .scaleEffect(bounceScale)
                     .animation(.spring(response: 0.3, dampingFraction: 0.4), value: bounceScale)
                     .shadow(color: .black.opacity(0.12), radius: 10, x: 0, y: 5)
 
                 // Animal name — pops on tap
                 Text(animal.name)
-                    .font(.system(size: 52, weight: .black, design: .rounded))
+                    .font(.system(size: isCompactHeight ? 40 : 52, weight: .black, design: .rounded))
                     .foregroundColor(.white)
                     .shadow(color: .black.opacity(0.2), radius: 4, x: 0, y: 2)
                     .scaleEffect(showNamePop ? 1.12 : 1.0)
                     .animation(.spring(response: 0.25, dampingFraction: 0.5), value: showNamePop)
-                    .padding(.top, 14)
+                    .padding(.top, isCompactHeight ? 4 : 14)
 
                 // Sound label (e.g. "Woof!")
                 Text(animal.soundLabel)
-                    .font(.system(size: 34, weight: .bold, design: .rounded))
+                    .font(.system(size: isCompactHeight ? 26 : 34, weight: .bold, design: .rounded))
                     .foregroundColor(.white.opacity(0.90))
-                    .padding(.top, 6)
+                    .padding(.top, isCompactHeight ? 2 : 6)
                     .opacity(showSoundLabel ? 1.0 : 0.0)
                     .scaleEffect(showSoundLabel ? 1.0 : 0.5)
                     .animation(.spring(response: 0.3, dampingFraction: 0.5), value: showSoundLabel)
@@ -105,7 +109,7 @@ struct AnimalCardView: View {
                 }
                 .font(.system(size: 16, weight: .medium, design: .rounded))
                 .foregroundColor(.white.opacity(0.55))
-                .padding(.bottom, 32)
+                .padding(.bottom, isCompactHeight ? 10 : 32)
             }
         }
         .contentShape(Rectangle())
